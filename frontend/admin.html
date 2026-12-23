@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART-CANTEEN Admin</title>
+</head>
+
+<body>
+    <h1>SMART-CANTEEN Admin Panel</h1>
+    <h2>Manage Orders</h2>
+
+    <div id="orders-list"></div>
+    <hr>
+
+<h2>Manage Food Items</h2>
+
+<h3>Add New Food</h3>
+
+<form id="food-form">
+    <input type="text" id="food-name" placeholder="Food Name" required>
+    <input type="number" id="food-price" placeholder="Price" required>
+    <input type="number" id="food-calories" placeholder="Calories" required>
+    <input type="number" id="food-protein" placeholder="Protein" required>
+    <input type="number" id="food-carbs" placeholder="Carbs" required>
+    <input type="number" id="food-fats" placeholder="Fats" required>
+
+    <button type="submit">Add Food</button>
+</form>
+
+<h3>Available Food Items</h3>
+<div id="food-list"></div>
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
